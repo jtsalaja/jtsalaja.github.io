@@ -5,6 +5,7 @@ date: 2026-09-28
 stack: ["Python", "NumPy", "SciPy", "Optimization"]
 repoUrl: "https://github.com/jtsalaja/evol-comp"
 featured: false
+order: 98
 ---
 
 ## Overview
