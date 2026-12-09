@@ -18,7 +18,7 @@ AI tools now write a lot of code, and that code can contain subtle bugs, so we n
 
 ## What I built
 
-The program is a cinema ticket pricer where an AI-style bug turns the senior rule into `age > 75` instead of `age >= 65`. A chromosome is four integers (two comparison operators and two thresholds), and fitness is the number of tests passed. 
+I built a genetic algorithm that repairs a small Python program, and then added Z3 to check its repairs and guide the search. The program is a cinema ticket pricer, where an AI-style bug turns the senior rule into `age > 75` instead of `age >= 65`. In the GA, each candidate repair is a chromosome of four integers (two comparison operators and two thresholds), and its fitness is the number of tests it passes. To see how well this works, I compared two test suites and three search methods. Finally, I built a loop in which Z3 verifies each repair and turns any mistake it finds into a new test for the GA.
 
 ## Findings
 
