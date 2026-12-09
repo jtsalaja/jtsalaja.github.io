@@ -5,7 +5,7 @@ date: 2026-12-03
 stack: ["Python", "Z3", "Genetic Algorithms", "Formal Verification"]
 repoUrl: "https://github.com/jtsalaja/program-repair"
 featured: false
-order: 100
+order: 0
 ---
 
 ## Overview
